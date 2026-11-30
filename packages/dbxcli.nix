@@ -5,13 +5,13 @@
 }:
 buildGoModule rec {
   pname = "dbxcli";
-  version = "3.8.2";
+  version = "3.8.3";
 
   src = fetchFromGitHub {
     owner = "dropbox";
     repo = "dbxcli";
     tag = "v${version}";
-    hash = "sha256-NXF17pNt13bF21OfzYj0OT8H+ivuLYB6/lIWoh9j9mU=";
+    hash = "sha256-3xOQGgbz9B7PAI7TBBfyqIfdVwQ2AcC6qVp5d+gByxg=";
   };
 
   vendorHash = "sha256-6S3qkd0dM5ZoWK3ghjQ50AYWm+cAUa3ok/r3bbcatF8=";
