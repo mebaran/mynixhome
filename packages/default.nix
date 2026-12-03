@@ -6,6 +6,8 @@
 }: let
   aipkgs = with aitools; [
     # codex-acp
+    antigravity-cli # agy
+    antigravity-hub
     claude-code
     hunk
     skills
