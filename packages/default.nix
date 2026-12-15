@@ -6,6 +6,7 @@
 }: let
   aipkgs = with aitools; [
     # codex-acp
+    agent-browser # headless browser CLI for agents; wrapped with its own chromium
     antigravity-cli # agy
     antigravity-hub
     claude-code
