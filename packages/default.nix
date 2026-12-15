@@ -71,6 +71,7 @@ in {
       alejandra
 
       # productivity
+      _1password-cli # `op`
       glow # markdown previewer in terminal
       just # project command runner and executable runbooks
 

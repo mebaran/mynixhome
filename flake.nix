@@ -179,6 +179,7 @@
     }: let
       pkgs = import nixpkgs {
         inherit system;
+        config.allowUnfreePredicate = pkg: builtins.elem (lib.getName pkg) ["1password-cli"];
       };
     in {
       packages.${system}.default = home-manager.packages.${system}.default;
