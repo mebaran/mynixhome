@@ -25,6 +25,8 @@ in {
         "PASEO_LISTEN=0.0.0.0:6767"
         # DNS-rebinding allowlist for MagicDNS names; IPs are always allowed.
         "PASEO_HOSTNAMES=.tail209f5d.ts.net"
+        # Serve the bundled browser web UI on the daemon origin (:6767).
+        "PASEO_WEB_UI_ENABLED=true"
         # Agent CLIs (claude, codex, git, gh, ...) spawned by the daemon need
         # the user's profile, not systemd's minimal PATH.
         "PATH=${home}/.nix-profile/bin:${home}/.local/state/nix/profile/bin:/etc/profiles/per-user/${config.home.username}/bin:/run/current-system/sw/bin:/run/wrappers/bin:/nix/var/nix/profiles/default/bin"
