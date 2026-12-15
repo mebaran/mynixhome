@@ -9,7 +9,6 @@
     dconf
     file-roller
     mpv
-    _1password-gui
   ];
 
   # Run nixpkgs Electron/Chromium apps (1Password, VS Code, ...) natively on
