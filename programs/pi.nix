@@ -121,9 +121,10 @@
     "gh-fix-ci"
   ];
 
-  globalSkillFiles = lib.mapAttrs' (name: text:
-    lib.nameValuePair ".agents/skills/${name}/SKILL.md" {inherit text;})
-  globalSkills;
+  globalSkillFiles =
+    lib.mapAttrs' (name: text:
+      lib.nameValuePair ".agents/skills/${name}/SKILL.md" {inherit text;})
+    globalSkills;
 
   openaiGlobalSkillFiles = builtins.listToAttrs (map (name: {
       name = ".agents/skills/${name}";

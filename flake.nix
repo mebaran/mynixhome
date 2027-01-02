@@ -90,9 +90,10 @@
     in {
       packages.${system} = nvimPackages // skillSources // {inherit dbxcli pgservicedburi;};
       checks.${system}.nvim = nixvimLib.check.mkTestDerivationFromNixvimModule nixvimModule;
-      devShells.${system} = lib.mapAttrs' (name: value:
-        lib.nameValuePair name (pkgs.mkShell {buildInputs = [value];}))
-      nvimPackages;
+      devShells.${system} =
+        lib.mapAttrs' (name: value:
+          lib.nameValuePair name (pkgs.mkShell {buildInputs = [value];}))
+        nvimPackages;
     };
     cliModules = [
       stylix.homeModules.stylix
